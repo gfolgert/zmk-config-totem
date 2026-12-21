@@ -384,39 +384,6 @@
             layers = <0>;
             bindings = <&kp MINUS>;
         };        
-        
-
-        //Macros
-        combo_gfemail {
-            timeout-ms = <25>;
-            key-positions = <6 13 18>;
-            layers = <0>;
-            bindings = <&gfemail>;
-        };
-        combo_handle {
-            timeout-ms = <25>;
-            key-positions = <13 6 17>;
-            layers = <0>;
-            bindings = <&gfhandle>;
-        };
-        combo_phonenum {
-            timeout-ms = <25>;
-            key-positions = <13 27 29>;
-            layers = <0>;
-            bindings = <&phonenum>;
-        };
-        combo_name {
-            timeout-ms = <25>;
-            key-positions = <13 27 17>;
-            layers = <0>;
-            bindings = <&gfname>;
-        };
-        combo_thumbsup {
-            timeout-ms = <25>;
-            key-positions = <8 27>;
-            layers = <0>;
-            bindings = <&thumbsup>;
-        };
 
 
         //Misc
@@ -489,64 +456,6 @@
 
 
 / {
-    macros {
-    
-        gfemail: gfemail {
-            label = "gfemail";
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap_time 1>
-                , <&macro_tap &kp G &kp F &kp O &kp L &kp G &kp E &kp R &kp T &kp AT_SIGN &kp G &kp M &kp A &kp I &kp L &kp DOT &kp C &kp O &kp M>
-                ;
-        };
-
-        gfhandle: gfhandle {
-            label = "gfhandle";
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap_time 1>
-                , <&macro_tap &kp G &kp F &kp O &kp L &kp G &kp E &kp R &kp T>
-                ;
-        };
-    
-        phonenum: phonenum {
-            label = "phonenum";
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap_time 1>
-                , <&macro_tap &kp N6 &kp N0 &kp N8 &kp N3 &kp N0 &kp N1 &kp N5 &kp N4 &kp N2 &kp N8>
-                ;
-        };
-
-        gfname: gfname {
-            label = "gfname";
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap_time 1>
-                , <&macro_tap &kp LS(G) &kp A &kp V &kp I &kp N &kp SPACE &kp LS(F) &kp O &kp L &kp G &kp E &kp R &kp T>
-                ;
-        };
-
-        thumbsup: thumbsup {
-            label = "thumbsup";
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings
-                = <&macro_tap_time 1>
-                , <&macro_tap &kp SEMI &kp Y &kp E &kp P>
-                ;
-        };
-
-	
-    };
-};
-
-
-/ {
     keymap {
         compatible = "zmk,keymap";
         label ="Default keymap";
@@ -562,9 +471,9 @@
         
         numpad_layer {
             bindings = <
-                &kp LG(Q)    &kp LG(W)  &kp LG(F)  &kp LG(P)  &kp LG(B)                  &none  &kp N7  &kp N8  &kp N9  &trans
+                &kp LG(Q)    &kp LG(W)  &kp LG(F)  &kp LG(P)  &kp LG(B)                  &none  &kp N7  &kp N8  &kp N9  &kp LG(TAB)
                 &lt 5 LG(A)  &kp LG(R)  &kp LG(S)  &kp LG(T)  &kp LG(G)                  &none  &kp N4  &kp N5  &kp N6  &kp DOT
-         &none  &kp LG(Z)    &kp LG(X)  &kp LG(C)  &kp LG(D)  &kp LG(V)                  &none  &kp N1  &kp N2  &kp N3  &trans   &none
+         &none  &kp LG(Z)    &kp LG(X)  &kp LG(C)  &kp LG(D)  &kp LG(V)                  &none  &kp N1  &kp N2  &kp N3  &kp LG(ENTER)  &none
                                                    &trans     &trans     &trans  &trans  &lt 4 N0    &trans
             >;
         };
