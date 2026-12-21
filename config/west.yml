@@ -6,7 +6,7 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      revision: v0.3
 #      revision: mouse-ftc                   # <--- MOUSE KEYS REPO
       import: app/west.yml
   self:
