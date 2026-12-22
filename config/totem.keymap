@@ -70,6 +70,20 @@
             display-name = "Toggle Layer Off";
             toggle-mode = "off";
         };
+
+        mm_quote_left: mod_morph_quote_left {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp LA(RBKT)>, <&kp LA(LBKT)>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        mm_quote_right: mod_morph_quote_right {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp LS(LA(RBKT))>, <&kp LS(LA(LBKT))>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
     };
 };
 
@@ -203,26 +217,14 @@
         combo_enter_right {
             timeout-ms = <25>;
             key-positions = <17 18>;
-            layers = <0 2 4>;
+            layers = <0 1 2 4>;
             bindings = <&kp ENTER>;
-        };
-        combo_cmd_enter {
-            timeout-ms = <25>;
-            key-positions = <17 18>;
-            layers = <1>;
-            bindings = <&kp LG(ENTER)>;
         };
         combo_tab_right {
             timeout-ms = <25>;
             key-positions = <17 29>;
-            layers = <0 2 4>;
+            layers = <0 1 2 4>;
             bindings = <&kp TAB>;
-        };
-        combo_cmd_tab {
-            timeout-ms = <25>;
-            key-positions = <17 29>;
-            layers = <1 6>;
-            bindings = <&cmd_tab_start>;
         };
         combo_shifttab_right {
             timeout-ms = <25>;
@@ -241,29 +243,17 @@
 
 
         //Quotes
-        combo_quote_curly_single_left {
+        combo_quote_curly_left {
             timeout-ms = <25>;
             key-positions = <7 16>;
-            layers = <0>;
-            bindings = <&kp LA(RBKT)>;
+            layers = <0 1 2 4>;
+            bindings = <&mm_quote_left>;
         };
-        combo_quote_curly_single_right {
+        combo_quote_curly_right {
             timeout-ms = <25>;
             key-positions = <7 18>;
-            layers = <0>;
-            bindings = <&kp LS(LA(RBKT))>;
-        };
-        combo_quote_curly_double_left {
-            timeout-ms = <25>;
-            key-positions = <7 16>;
-            layers = <1>;
-            bindings = <&kp LA(LBKT)>;
-        };
-        combo_quote_curly_double_right {
-            timeout-ms = <25>;
-            key-positions = <7 18>;
-            layers = <1>;
-            bindings = <&kp LS(LA(LBKT))>;
+            layers = <0 1 2 4>;
+            bindings = <&mm_quote_right>;
         };
         combo_quote_regular_single {
             timeout-ms = <25>;
@@ -550,7 +540,7 @@
 
         main_layer {
             bindings = <
-                &kp Q  &kp W  &kp F  &kp P  &kp B                                        &kp J  &kp L  &kp U      &kp Y    &kp TAB
+                &kp Q  &kp W  &kp F  &kp P  &kp B                                        &kp J  &kp L  &kp U      &kp Y    &kp O
                 &kp A  &kp R  &kp S  &kp T  &kp G                                        &kp M  &kp N  &kp E      &kp I    &kp O
          &none  &kp Z  &kp X  &kp C  &kp D  &kp V                                        &kp K  &kp H  &kp COMMA  &kp DOT  &kp ENTER  &none
                                      &none  &mo_num_cmd  &kp LSHFT  &lt 2 BSPC  &lt 3 SPACE  &none
