@@ -553,7 +553,7 @@
                 &kp Q  &kp W  &kp F  &kp P  &kp B                                        &kp J  &kp L  &kp U      &kp Y    &kp TAB
                 &kp A  &kp R  &kp S  &kp T  &kp G                                        &kp M  &kp N  &kp E      &kp I    &kp O
          &none  &kp Z  &kp X  &kp C  &kp D  &kp V                                        &kp K  &kp H  &kp COMMA  &kp DOT  &kp ENTER  &none
-                                     &kp LC(LA(LS(LGUI)))  &mo_num_cmd  &kp LSHFT  &lt 2 BSPC  &lt 3 SPACE  &kp ENTER
+                                     &none  &mo_num_cmd  &kp LSHFT  &lt 2 BSPC  &lt 3 SPACE  &none
             >;
         };
         
