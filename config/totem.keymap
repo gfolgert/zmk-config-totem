@@ -552,10 +552,10 @@
 
         main_layer {
             bindings = <
-                &kp Q  &kp W         &kp F        &kp P        &kp B                                           &kp J  &kp L        &kp U        &kp Y         &kp TAB
-                &kp A  &hml LCTRL R  &hml LALT S  &hml LGUI T  &kp G                                           &kp M  &hmr LGUI N  &hmr RALT E  &hmr RCTRL I  &kp O
-         &none  &kp Z  &kp X         &kp C        &kp D        &kp V                                           &kp K  &kp H        &kp COMMA    &kp DOT       &kp ENTER  &none
-                                                  &kp LC(LA(LS(LGUI)))  &mo_num_cmd  &kp LSHFT  &lt 2 BSPC  &lt 3 SPACE  &kp ENTER
+                &kp Q                     &kp W  &kp F  &kp P  &kp B                                        &kp J  &kp L  &kp U      &kp Y    &kp TAB
+                &hml LC(LA(LS(LGUI))) A   &kp R  &kp S  &kp T  &kp G                                        &kp M  &kp N  &kp E      &kp I    &hmr LC(LA(LS(LGUI))) O
+         &none  &kp Z                     &kp X  &kp C  &kp D  &kp V                                        &kp K  &kp H  &kp COMMA  &kp DOT  &kp ENTER  &none
+                                                 &kp LC(LA(LS(LGUI)))  &mo_num_cmd  &kp LSHFT  &lt 2 BSPC  &lt 3 SPACE  &kp ENTER
             >;
         };
         
