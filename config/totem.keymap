@@ -229,14 +229,26 @@
         combo_enter_right {
             timeout-ms = <25>;
             key-positions = <17 18>;
-            layers = <0 1 2 4>;
+            layers = <0 2 4>;
             bindings = <&kp ENTER>;
+        };
+        combo_cmd_enter {
+            timeout-ms = <25>;
+            key-positions = <17 18>;
+            layers = <1>;
+            bindings = <&kp LG(ENTER)>;
         };
         combo_tab_right {
             timeout-ms = <25>;
             key-positions = <17 29>;
-            layers = <0 1 2 4>;
+            layers = <0 2 4>;
             bindings = <&kp TAB>;
+        };
+        combo_cmd_tab {
+            timeout-ms = <25>;
+            key-positions = <17 29>;
+            layers = <1 6>;
+            bindings = <&cmd_tab_start>;
         };
         combo_shifttab_right {
             timeout-ms = <25>;
