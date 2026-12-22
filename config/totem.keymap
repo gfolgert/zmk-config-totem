@@ -172,6 +172,12 @@
             layers = <0 1 2 3 4 5>;
             bindings = <&kp LA(LGUI)>;
         };
+        combo_hyper_left {
+            timeout-ms = <25>;
+            key-positions = <13 24>;
+            layers = <0 1 2 3 4 5>;
+            bindings = <&kp LC(LA(LS(LGUI)))>;
+        };
 
 
         //Modifiers – Right Hand
@@ -210,6 +216,12 @@
             key-positions = <7 17 6 16>;
             layers = <0 1 2 3 4 5>;
             bindings = <&kp RA(RGUI)>;
+        };
+        combo_hyper_right {
+            timeout-ms = <25>;
+            key-positions = <16 27>;
+            layers = <0 1 2 3 4 5>;
+            bindings = <&kp LC(LA(LS(LGUI)))>;
         };
 
 
